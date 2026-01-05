@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas Teknologi - Kayla</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="main-nav">
+        <div class="container">
+            <div class="nav-brand">Tugas Teknologi</div>
+            <div class="nav-links">
+                <button class="nav-btn active" onclick="showPage('page-materi', this)">Materi Riset</button>
+                <button class="nav-btn" onclick="showPage('page-profile', this)">Profil Penulis</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        
+        <div id="page-materi" class="page-content active">
+            <header class="page-header">
+                <h1>Keputusan Teknologi & Akibat Sosial</h1>
+                <p>Analisis mendalam mengenai dampak pilihan teknologi terhadap struktur masyarakat.</p>
+            </header>
+
+            <section class="card">
+                <h2>I. Pendahuluan</h2>
+                <div class="sub">
+                    <h3>1. Definisi Keputusan Teknologi</h3>
+                    <p>Pilihan sadar individu/organisasi untuk mengadopsi atau membatasi teknologi demi efisiensi dan ekonomi.</p>
+                    <small>Sumber: OECD (2019)</small>
+                </div>
+                <div class="sub">
+                    <h3>2. Definisi Akibat Sosial</h3>
+                    <p>Perubahan pola interaksi dan struktur kekuasaan akibat teknologi.</p>
+                    <small>Sumber: Castells, M. (2010)</small>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2>II. Dampak Positif</h2>
+                <div class="sub">
+                    <h3>1. Efisiensi & Produktivitas</h3>
+                    <p>Otomatisasi meningkatkan akurasi dan transparansi sektor publik.</p>
+                </div>
+                <div class="sub">
+                    <h3>2. Akses Global</h3>
+                    <p>Membentuk masyarakat jaringan yang mempercepat pertukaran pengetahuan.</p>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2>III. Dampak Negatif</h2>
+                
+                <div class="sub">
+                    <h3>1. Kesenjangan Digital</h3>
+                    <p>Pelebaran jarak antara kelompok masyarakat yang memiliki akses teknologi dan yang tidak.</p>
+                </div>
+                <div class="sub">
+                    <h3>2. Privasi & Keamanan</h3>
+                    <p>Data pribadi menjadi komoditas; risiko pengawasan (Surveillance Capitalism).</p>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2>IV. Studi Kasus</h2>
+                <div class="case"><strong>Media Sosial:</strong> Mempercepat hoaks dan polarisasi politik melalui algoritma engagement.</div>
+                <div class="case"><strong>AI Rekrutmen:</strong> Bias algoritma yang mendiskriminasi kandidat perempuan.</div>
+            </section>
+
+            <section class="card">
+                <h2>V. Etika & Kesimpulan</h2>
+                <p>Pentingnya Literasi Digital dan Regulasi Perlindungan Data (UU PDP) untuk menjaga keadilan.</p>
+                <blockquote class="quote">
+                    "Teknologi bukanlah penentu masa depan, keputusan manusialah yang menentukannya."
+                </blockquote>
+            </section>
+        </div>
+
+        <div id="page-profile" class="page-content">
+            <div class="profile-layout card">
+                <div class="profile-header">
+                    <img src="poto profil.jpeg" alt="poto profile.jpeg" class="profile-big-img">
+                    <h1>Profil Penulis</h1>
+                </div>
+                <hr>
+                <div class="profile-body">
+                    <table class="profile-table">
+                        <tr>
+                            <th>Nama Lengkap</th>
+                            <td>: Kayla van der vaart hariyadi</td>
+                        </tr>
+                        <tr>
+                            <th>Kelas</th>
+                            <td>: 1 A</td>
+                        </tr>
+                        <tr>
+                            <th>NIM</th>
+                            <td>: 2515354077</td>
+                        </tr>
+                        <tr>
+                            <th>Fokus Riset</th>
+                            <td>: Dampak Sosial & Etika Teknologi</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Kayla van der vaart hariyadi</p>
+    </footer>
+
+    <script>
+        function showPage(pageId, btn) {
+            // Sembunyikan semua halaman
+            document.querySelectorAll('.page-content').forEach(p => p.classList.remove('active'));
+            // Hapus status active di semua tombol
+            document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+            
+            // Tampilkan halaman yang dipilih
+            document.getElementById(pageId).classList.add('active');
+            // Aktifkan tombol yang diklik
+            btn.classList.add('active');
+            
+            // Scroll ke atas otomatis
+            window.scrollTo(0,0);
+        }
+    </script>
+</body>
+</html>
